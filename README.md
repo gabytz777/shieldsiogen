@@ -1,6 +1,11 @@
 # 🛡️ shield ui generator
 
-a small goofy tool that makes shields.io badges
+![python](https://img.shields.io/badge/python-3.11+-blue?style=for-the-badge)
+![flask](https://img.shields.io/badge/flask-web-lightgrey?style=for-the-badge)
+![status](https://img.shields.io/badge/status-useless%20but%20works-brightgreen?style=for-the-badge)
+![vibes](https://img.shields.io/badge/vibes-questionable-purple?style=for-the-badge)
+
+a small goofy tool that makes shields.io badges without pain
 
 you can use it in:
 - 🌐 a web page (localhost)
