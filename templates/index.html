@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shield UI Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Shield UI Generator</h1>
+
+    <form method="POST">
+        <input name="label" placeholder="Label" required>
+        <input name="message" placeholder="Message" required>
+        <input name="color" placeholder="Color" required>
+
+        <select name="style">
+            <option value="flat">flat</option>
+            <option value="flat-square">flat-square</option>
+            <option value="for-the-badge">for-the-badge</option>
+        </select>
+
+        <input name="logo" placeholder="Logo (optional)">
+        <button type="submit">Generate</button>
+    </form>
+
+    {% if badge %}
+        <div class="result">
+            <h2>Result:</h2>
+            <img src="{{ badge }}">
+            <p>{{ badge }}</p>
+        </div>
+    {% endif %}
+</div>
+
+</body>
+</html>
